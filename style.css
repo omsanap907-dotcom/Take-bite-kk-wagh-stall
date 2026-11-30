@@ -2,3 +2,5 @@
 
 
 @media(max-width:750px){body{padding-bottom:110px}aside .place{position:fixed;bottom:16px;right:16px;width:calc(50% - 24px);z-index:1000;box-shadow:0 8px 28px #0003;border-radius:16px;margin:0;padding:16px}#clear{position:fixed;bottom:16px;left:16px;width:calc(50% - 24px);z-index:1000;box-shadow:0 8px 28px #0003;border-radius:16px;margin:0;padding:16px;background:#555;color:#fff}aside{padding-bottom:100px}}
+
+.floating-count{display:inline-flex;align-items:center;justify-content:center;background:#fff;color:#111;border-radius:50%;min-width:26px;height:26px;margin-left:8px;font-size:14px;font-weight:800;}
