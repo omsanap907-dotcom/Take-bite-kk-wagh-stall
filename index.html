@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Take a Bite</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div><h1>Take a Bite</h1><p>Stall order screen</p></div><div class="header-actions"><button id="export" class="secondary">Export Excel</button><button id="clear" class="secondary">Clear current order</button></div></header>
+<main><section><div class="toolbar"><input id="search" placeholder="Search menu…" /><div id="categories"></div></div><div id="menu" class="menu"></div></section>
+<aside><h2>Current order</h2><div id="cart"></div><div class="total"><span>Total</span><strong id="total">₹0</strong></div><button id="place" class="place">Save order</button><div id="msg"></div><hr><h3>Saved orders</h3><div id="orders"></div></aside></main>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script><script src="app.js"></script></body></html>
